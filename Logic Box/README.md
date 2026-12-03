@@ -1,4 +1,4 @@
-Click here for video: https://drive.google.com/file/d/1ujFl7wmRvTW29IX7qE4njy8SsH4laCT9/view?usp=sharing
+Click here for video: https://drive.google.com/file/d/196dTnhQFibGor3Gedi9hmAOzoQQMPGEH/view?usp=sharing
 # 🚀 Logic Box – Pattern Generator & Number Analyzer
 
 > **A Python console application that combines pattern generation and number analysis to demonstrate the use of loops, functions, conditional statements, and menu-driven programming.**
