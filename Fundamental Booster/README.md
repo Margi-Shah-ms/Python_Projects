@@ -1,4 +1,4 @@
-Click here for video: https://drive.google.com/file/d/19th0Vcyz9AtIQ5HepVLTE5lRGD822uAp/view?usp=sharing
+Click here for video: https://drive.google.com/file/d/1PXeX2wmlKw-9ZnIXK--rPL8H4kq-zATN/view?usp=sharing
 # 🚀 Interactive Personal Data Collector
 
 ## 📌 Project Overview
