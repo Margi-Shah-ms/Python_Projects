@@ -1,4 +1,4 @@
-Click here for the video: https://drive.google.com/file/d/1BieZKGu_cekrqyBFbWzPlRoT0iKicpr2/view?usp=sharing
+Click here for the video: https://drive.google.com/file/d/1cKD7MhmX3R_wDKy6w_qTi69vFvfYQ_Bu/view?usp=sharing
 
 # 📔 Personal Journal Manager
 
