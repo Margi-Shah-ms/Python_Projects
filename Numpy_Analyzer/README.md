@@ -58,6 +58,15 @@ Calculate important statistical measures:
 
 ### output: 
 
+<img width="541" height="578" alt="image" src="https://github.com/user-attachments/assets/d72f6aee-a568-45bc-8349-b8c94aaffb08" />
+
+<img width="371" height="578" alt="image" src="https://github.com/user-attachments/assets/e2d9c21f-1b6f-4c8d-9785-0050ebfe5612" />
+
+<img width="441" height="586" alt="image" src="https://github.com/user-attachments/assets/9e14a117-f1bc-4536-9aef-5861e6203412" />
+
+<img width="478" height="550" alt="image" src="https://github.com/user-attachments/assets/a5b91899-2a06-4fbf-af3a-fb40a826e638" />
+
+<img width="551" height="540" alt="image" src="https://github.com/user-attachments/assets/854a69fd-0e13-4e74-a571-f071356626d1" />
 
 ## 🛠️ Technologies Used
 
